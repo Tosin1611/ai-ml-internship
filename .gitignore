@@ -1,0 +1,6 @@
+__pycache__/
+.ipynb_checkpoints/
+*.csv
+!telco-churn/top_200_highest_risk.csv
+.env
+.DS_Store
